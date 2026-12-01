@@ -1,1 +1,33 @@
+# Data
+/data/
+*.pgn
+*.pgn.zst
+*.parquet
+
+# Engines and tablebases
+/engines/
+*.rtbw
+*.rtbz
+
+# Experiment outputs
+/mlruns/
+/artifacts/
+optuna*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Misc
+.env
 .wakatime-project
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
